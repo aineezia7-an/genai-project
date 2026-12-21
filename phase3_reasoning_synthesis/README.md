@@ -7,7 +7,7 @@ Setup: Qwen2.5-1.5B-Instruct (4-bit), 100 GSM8K test problems, 32 samples per pr
 ## Files
 
 - Phase3_passk_v2.ipynb: sampling code (base and adapted model)
-- Phase3_analysis2.ipynb: pass@k, bootstrap intervals, three scoring rules
+- phase3-analysiss.ipynb: pass@k, bootstrap intervals, three scoring rules
 - samples_adapted.jsonl: adapted model, 400-token limit
 - samples_base.jsonl: base model, 400-token limit
 - samples_base_800.jsonl: base model, 800-token limit
