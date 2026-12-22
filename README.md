@@ -1,6 +1,6 @@
 # Gen AI project: Large Reasoning Models (Track A)
 
-Student project for the Generative AI course (GIKI). Question: does fine-tuning change what a model can solve (pass@k), or only how reliably and briefly it answers?
+Course project for the Generative AI course (GIKI). Question: does fine-tuning change what a model can solve (pass@k), or only how reliably and briefly it answers?
 
 ## Structure
 
